@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="styles 3.css">
+    
+</head>
+        <nav>
+            <ul>
+                <li><a href="http://127.0.0.1:5500/index%201.html">Página Inicial</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2 style="color: red; text-align: center;">Bienvenido a tu Perfil</h2>
+            <p style="color: red; text-align: center;">Aquí podrás actualizar tus datos personales.</p>
+            <form action="#" method="post">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" required>
+                
+                <label for="fecha-nacimiento">Fecha de Nacimiento:</label>
+                <input type="date" id="fecha-nacimiento" name="fecha-nacimiento" required>
+                
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+                
+                <label for="nombre-usuario">Nombre de Usuario:</label>
+                <input type="text" id="nombre-usuario" name="nombre-usuario" required>
+                
+                <label for="sexo">Identificador de Sexo:</label>
+                <select id="sexo" name="sexo" required>
+                    <option value="masculino">Masculino</option>
+                    <option value="femenino">Femenino</option>
+                    <option value="otro">Otro</option>
+                    <option value="prefiero-no-decirlo">Prefiero no decirlo</option>
+                </select>
+                
+                <button type="submit">Actualizar</button>
+                 <button type="submit">Registrar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
+     
+    <script>
+        document.getElementById("registro-form").addEventListener("submit", function(event) {
+            event.preventDefault(); // Evita el envío real del formulario
+            
+            // Simulación de almacenamiento de datos (en una aplicación real, se enviaría a un servidor)
+            alert("Registro exitoso. Serás redirigido a la página principal.");
+            
+            // Redirigir a la página principal local
+            window.location.href = "file:///C:/Users/Manuel/Documents/pag.web/ndex.html";
+        });
+    </script>
+
+</body>
+</html>
+
